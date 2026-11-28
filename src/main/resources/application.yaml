@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: spring-boot-cache
+
+  config:
+    import: optional:file:.env[.properties]
+
+
+  security:
+    user:
+      name: admin
+      password: ${CACHE_ADMIN_PASSWORD:cambiame}
+      roles: ADMIN
+
+app:
+  cache:
+    source: db   # o "api"
+
